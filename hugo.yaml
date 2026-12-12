@@ -2,3 +2,23 @@ baseURL: https://carrollmesh.org/
 locale: en-us
 title: Carroll Mesh
 theme: PaperMod
+
+params:
+  homeInfoParams:
+    Title: "Carroll County Mesh"
+    Content: >
+      A community Meshtastic network for Carroll County and North Central Maryland.
+      Find out how to get on the mesh, which settings we use, and where nodes are.
+  ShowReadingTime: false
+
+menu:
+  main:
+    - name: Get Started
+      url: /get-started/
+      weight: 1
+    - name: Settings
+      url: /settings/
+      weight: 2
+    - name: About
+      url: /about/
+      weight: 3
